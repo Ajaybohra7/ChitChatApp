@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ChitChat.Application/ChitChat.Application.csproj" />
+  <Project Path="ChitChat.Domain/ChitChat.Domain.csproj" />
+  <Project Path="ChitChat.Infrastructure/ChitChat.Infrastructure.csproj" />
+  <Project Path="ChitChat/ChitChat.Api.csproj" />
+</Solution>
